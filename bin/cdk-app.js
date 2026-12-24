@@ -14,6 +14,9 @@ const envConfigs = {
       region: 'us-east-1',
     },
     context: {
+      news: {
+        bucket: `${envName}-news-${cdk.Aws.ACCOUNT_ID}`,
+      },
       gateway: {
         certificateId: 'f55e911f-453e-4e27-8569-276156c987fd',
         domainName: `${envName}-zipcode.jsx.jp`,
@@ -26,6 +29,9 @@ const envConfigs = {
       region: 'ap-northeast-1',
     },
     context: {
+      news: {
+        bucket: `${envName}-news-${cdk.Aws.ACCOUNT_ID}`,
+      },
       gateway: {
         certificateId: '1c06e554-19c4-4cc8-abf0-4dc84803e2f5',
         domainName: `${envName}-zipcode.jsx.jp`,
